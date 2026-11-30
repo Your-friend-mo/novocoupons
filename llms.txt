@@ -1,7 +1,7 @@
 # NovoCoupons
 > NovoCoupons is a verified coupon code directory for gaming, apps, and digital products. All codes are hand-tested daily with a 99.4% success rate. Save an average of $38.50 per order.
 
-## Key Pages
+## Key Hub Pages
 - [Home](https://novocoupons.comee.online/): Browse all verified coupon deals on NovoCoupons
 - [Gaming Coupons](https://novocoupons.comee.online/gaming-coupons.html): Verified gaming promo codes for Fortnite, Roblox, Valorant, Minecraft, and more
 - [Apps & Software Coupons](https://novocoupons.comee.online/apps-software-coupons.html): Verified promo codes for ChatGPT Plus, Claude Pro, and digital apps
